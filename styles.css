@@ -1,0 +1,225 @@
+/* --- Global Resets & Variables --- */
+:root {
+    --primary-blue: #224CC6; /* Header Blue */
+    --accent-orange: #FF7F59; /* Hero Orange */
+    --accent-yellow: #FFD953; /* Placeholder Yellow */
+    --dark-blue: #1A2E69; /* Footer Dark Blue */
+    --text-color: #1A2E69; /* Dark blue text */
+    --white: #ffffff;
+    --font-main: 'Poppins', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-main);
+    background-color: var(--white);
+    color: var(--text-color);
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- Header --- */
+.main-header {
+    background-color: var(--primary-blue);
+    color: var(--white);
+    padding: 15px 0;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.1;
+}
+
+.logo-name {
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+
+.logo-sub {
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: var(--white);
+    font-size: 0.8rem;
+    font-weight: 500;
+    opacity: 0.9;
+    transition: opacity 0.3s;
+}
+
+.main-nav a:hover {
+    opacity: 1;
+    text-decoration: underline;
+}
+
+/* --- Hero Section --- */
+.hero {
+    background-color: var(--accent-orange);
+    height: 250px; /* Adjust height based on preference */
+    width: 100%;
+}
+
+/* --- Main Content Layout --- */
+main {
+    padding: 40px 20px;
+}
+
+.section-title {
+    color: var(--dark-blue);
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.subsection-title {
+    color: var(--dark-blue);
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+/* --- Reusable Components --- */
+.yellow-box {
+    background-color: var(--accent-yellow);
+    border-radius: 4px;
+    width: 100%;
+}
+
+/* About Section */
+.about-section {
+    margin-bottom: 40px;
+}
+
+.large-box {
+    height: 150px;
+}
+
+/* Featured Projects */
+.projects-section {
+    margin-bottom: 40px;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 equal columns */
+    gap: 20px;
+}
+
+.project-card {
+    height: 100px;
+}
+
+/* --- Bottom Info (Quick Links & Updates) --- */
+.bottom-info {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.info-column {
+    flex: 1;
+}
+
+/* "Quick Links" Line styling */
+.lines-placeholder {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.line {
+    height: 10px;
+    background-color: var(--primary-blue);
+    border-radius: 5px;
+}
+
+.line-long { width: 100%; max-width: 250px; }
+.line-medium { width: 80%; max-width: 200px; }
+.line-short { width: 60%; max-width: 150px; }
+
+.update-box {
+    height: 100px;
+}
+
+/* --- Footer --- */
+.main-footer {
+    background-color: var(--dark-blue);
+    padding: 30px 0;
+    margin-top: auto;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-lines {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.white-line {
+    background-color: var(--white);
+    opacity: 0.8;
+}
+
+.footer-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.icon-box {
+    width: 30px;
+    height: 30px;
+    background-color: var(--white);
+    border-radius: 4px;
+}
+
+/* --- Mobile Responsiveness --- */
+/*@media (max-width: 768px) {
+    .header-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .projects-grid {
+        grid-template-columns: 1fr; 
+    } 
+
+    .bottom-info {
+        flex-direction: column;
+    }
+} */
