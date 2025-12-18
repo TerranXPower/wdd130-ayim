@@ -223,3 +223,39 @@ main {
         flex-direction: column;
     }
 } */
+
+/* ------------------- Ethan's Additions (Competition) -------------------- */
+
+.competition-timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    margin-top: 30px;
+    margin-bottom: 80px;
+}
+
+.timeline-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.timeline-dot {
+    width: 12px;
+    height: 12px;
+    background-color: var(--primary-blue);
+    border-radius: 50%;
+}
+
+.timeline-bar {
+    height: 40px;
+    max-width: 600px;
+    background-color: var(--accent-yellow);
+    border-radius: 4px;
+}
+
+.timeline-item:nth-child(1) .timeline-bar { width: 70%; }
+.timeline-item:nth-child(2) .timeline-bar { width: 50%; }
+.timeline-item:nth-child(3) .timeline-bar { width: 100%; }
+.timeline-item:nth-child(4) .timeline-bar { width: 37%; }
+.timeline-item:nth-child(5) .timeline-bar { width: 100%; }
